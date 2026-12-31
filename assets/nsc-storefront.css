@@ -1,0 +1,81 @@
+/* Network Shared Checkout — minimal storefront styles */
+
+.nsc-checkout-button {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.4em;
+	padding: 0.6em 1.2em;
+	background: #1e1e1e;
+	color: #fff;
+	border-radius: 4px;
+	text-decoration: none;
+}
+
+.nsc-checkout-button:hover {
+	background: #333;
+	color: #fff;
+}
+
+.nsc-cart-count {
+	background: #d63638;
+	color: #fff;
+	border-radius: 999px;
+	padding: 0 0.5em;
+	font-size: 0.85em;
+	line-height: 1.6;
+}
+
+.nsc-mini-cart {
+	border: 1px solid #e0e0e0;
+	border-radius: 6px;
+	padding: 1em;
+	max-width: 320px;
+}
+
+.nsc-mini-cart__items {
+	list-style: none;
+	margin: 0 0 1em;
+	padding: 0;
+}
+
+.nsc-mini-cart__item {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 0.5em;
+	padding: 0.4em 0;
+	border-bottom: 1px solid #f0f0f0;
+}
+
+.nsc-mini-cart__item--unavailable {
+	opacity: 0.5;
+	text-decoration: line-through;
+}
+
+.nsc-mini-cart__qty {
+	color: #666;
+	font-size: 0.9em;
+	white-space: nowrap;
+}
+
+.nsc-mini-cart__remove {
+	background: none;
+	border: none;
+	font-size: 1.1em;
+	cursor: pointer;
+	color: #999;
+}
+
+.nsc-mini-cart__remove:hover {
+	color: #d63638;
+}
+
+.nsc-mini-cart__view {
+	display: block;
+	text-align: center;
+	padding: 0.5em;
+	background: #1e1e1e;
+	color: #fff;
+	border-radius: 4px;
+	text-decoration: none;
+}
